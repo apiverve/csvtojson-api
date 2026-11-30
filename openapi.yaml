@@ -79,7 +79,10 @@ paths:
                   description: The CSV data to convert to JSON
                 delimiter:
                   type: string
-                  description: The delimiter used in the CSV
+                  description: >-
+                    The delimiter used in the CSV. When omitted, it is detected
+                    from the header line (comma, semicolon, tab or pipe), so
+                    European Excel exports with ; work as-is
                 has_header:
                   type: boolean
                   description: >-
