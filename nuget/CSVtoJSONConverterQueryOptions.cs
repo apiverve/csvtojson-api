@@ -17,7 +17,7 @@ namespace APIVerve.API.CSVtoJSONConverter
         public string Csv { get; set; }
 
         /// <summary>
-        /// The delimiter used in the CSV
+        /// The delimiter used in the CSV. When omitted, it is detected from the header line (comma, semicolon, tab or pipe), so European Excel exports with ; work as-is
         /// </summary>
         [JsonProperty("delimiter")]
         public string Delimiter { get; set; }
