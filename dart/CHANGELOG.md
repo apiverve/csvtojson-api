@@ -1,4 +1,4 @@
-## 1.2.6
+## 1.2.7
 
 - Initial release
 - Full API support for CSV to JSON Converter API

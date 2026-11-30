@@ -50,7 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [csv] (required) - The CSV data to convert to JSON
-/// * [delimiter] - The delimiter used in the CSV
+/// * [delimiter] - The delimiter used in the CSV. When omitted, it is detected from the header line (comma, semicolon, tab or pipe), so European Excel exports with ; work as-is
 /// * [hasHeader] - Whether the first row contains column headers (default: true)
 class CsvtojsonClient {
   final String apiKey;
